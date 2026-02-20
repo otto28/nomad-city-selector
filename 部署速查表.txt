@@ -1,0 +1,38 @@
+========================================
+  Streamlit 程序 - 部署速查表（以后用）
+========================================
+
+【新程序第一次部署】
+  1. 在 GitHub 建新仓库： https://github.com/new
+  2. 本地：放好 app.py + requirements.txt（同目录可放其它 .py）
+  3. 在本文件夹打开 cmd，执行：
+     git init
+     git add .
+     git commit -m "first"
+     git branch -M main
+     git remote add origin https://github.com/用户名/仓库名.git
+     git push -u origin main
+     （密码处粘贴 Token）
+  4. 打开 https://share.streamlit.io → New app
+     选仓库、main、Main file path 填 app.py → Deploy
+
+【更新已部署的程序】
+  在项目文件夹 cmd 执行：
+  git add .
+  git commit -m "更新"
+  git push
+  （Streamlit Cloud 一般会自动重新部署）
+
+【用脚本上传】
+  复制「通用上传脚本-新项目用.bat」到新项目文件夹
+  右键编辑，改 GITHUB_USER 和 REPO_NAME
+  双击运行，按提示输入 Token
+
+【requirements.txt 常用内容】
+  streamlit>=1.28.0
+  pandas>=2.0.0
+  plotly>=5.17.0
+  numpy>=1.24.0
+  （按你程序需要增删）
+
+========================================
